@@ -2,12 +2,12 @@ import React from "react";
 import GoodsCard from "./GoodsCard";
 
 const goods = [
-  { id: 1, name: "Apple", price: 15, image: "/img/apple.svg" },
-  { id: 2, name: "Pear", price: 20, image: "/img/pear.svg" },
-  { id: 3, name: "Grape", price: 25, image: "/img/grape.svg" },
-  { id: 4, name: "Peach", price: 18, image: "/img/peach.svg" },
-  { id: 5, name: "Banana", price: 30, image: "/img/banana.svg" },
-  { id: 6, name: "Orange", price: 22, image: "/img/orange.svg" },
+  { id: 1, name: "Apple", price: 15, image: "img/apple.svg" },
+  { id: 2, name: "Pear", price: 20, image: "img/pear.svg" },
+  { id: 3, name: "Grape", price: 25, image: "img/grape.svg" },
+  { id: 4, name: "Peach", price: 18, image: "img/peach.svg" },
+  { id: 5, name: "Banana", price: 30, image: "img/banana.svg" },
+  { id: 6, name: "Orange", price: 22, image: "img/orange.svg" },
 ];
 
 function Gallery() {

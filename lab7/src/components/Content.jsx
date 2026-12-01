@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "./Image";
 
-const IMG_SRC = "/img/image.png";
+const IMG_SRC = "img/image.png";
 const IMG_ALT = "Фото міста Варшава";
 
 class Content extends React.Component {
